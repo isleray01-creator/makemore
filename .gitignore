@@ -1,0 +1,7 @@
+cd ~/workspace/projects/a
+cat > .gitignore << 'EOF'
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+EOF
